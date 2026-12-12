@@ -1,15 +1,15 @@
-{% set version = "0.2.8" %}
+{% set version = "1.0.0" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
   name: r-geneset
-  version: "{{ version|replace('-', '_') }}"
+  version: {{ version|replace('-', '_') }}
 
 source:
   url:
     - {{ cran_mirror }}/src/contrib/geneset_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/geneset/geneset_{{ version }}.tar.gz
-  sha256: bef3c99cf496161ca7897d6e34652af36ebae5ffb7f89929712aff49b36127f2
+  sha256: ac608363480b30896af4bc19cc21a986243e0592b3cbb64560d5326baba0d248
 
 build:
   number: 0
