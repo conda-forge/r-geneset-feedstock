@@ -3,7 +3,7 @@
 
 package:
   name: r-geneset
-  version: {{ version|replace('-', '_') }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: ac608363480b30896af4bc19cc21a986243e0592b3cbb64560d5326baba0d248
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
